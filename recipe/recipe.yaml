@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-http
-  version: "6.4.0"
+  version: "6.4.1"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_http-${{ version }}.tar.gz
-  sha256: 5993b66942aa01233119cad83f5f64bd8eb96fb2f9d3bddd49db62d59f28cb9a
+  sha256: b8a6b761d4da34c6f545636b16135c635d3e85ee64f02cb6aaa0a55cded264bf
 
 build:
   noarch: python
